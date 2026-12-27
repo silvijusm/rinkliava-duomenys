@@ -1,0 +1,382 @@
+{
+"Alytus, Kauno g. 73, 62107": [
+54.4030106,
+24.0371009
+],
+"Kaunas, Kalvarijos g. 138, 46403": [
+54.8513439,
+23.8431202
+],
+"Biruliškių k., 54469": [
+54.9243192,
+24.0113084
+],
+"Vilimiškės k., 97220": null,
+"Aleksandravo k., 68100": null,
+"Pikelių k. 8, 60375": null,
+"Nemakščių apyl., Pikelių k. 6, 60375": null,
+"Veiverių g. 132, Kaunas": null,
+"Migonių k., Kalvių g. 4, 56292": null,
+"Šingalių k., Kėdainių g. 44, 58185": null,
+"Vytėnai, Vytėnų vs 9, 42255": null,
+"Skraičionys, Skraičionių g. 1, 17140": [
+54.2041098,
+25.6210534
+],
+"Marijampolė, Stoties g. 49, 68261": [
+54.5621237,
+23.3661904
+],
+"Bajorų k., Šimonių g. 36, 29352": null,
+"Baisogalos k., Beržų g. 19, 82323": [
+55.6347521,
+23.7334602
+],
+"Radikių k., 13, 84164": [
+54.9655483,
+23.9253311
+],
+"Visaginas, Taikos pr. 47, 31217": [
+55.5903811,
+26.4633608
+],
+"Rietavo g. 32 Tverai": [
+55.7362443,
+22.1383099
+],
+"Vaidatonių k. 1, 73406": null,
+"Elektrėnai, Dubijos g. 36, 26130": [
+54.7865546,
+24.7141268
+],
+"Kuršukų k., Plento g. 1, 86120": null,
+"Maironių k., Kuršių g. 2, 86203": null,
+"Smėlinkos vs. 1, 33171": null,
+"Ginkūnų k., Aušros g. 26, 81492": [
+55.956265,
+23.3428393
+],
+"Raseiniai, Pikelių k. 1, 60376": null,
+"Lazdijai, Nekrūnų k. 1, 67171": null,
+"Varėna, Savanorių g. 5, 65186": [
+54.210663,
+24.5779996
+],
+"Kaunas, Raudondvario pl. 234, 47158": [
+54.9210858,
+23.8259223
+],
+"Panevėžys, Pušaloto g. 140, 35100": [
+55.7465678,
+24.3299817
+],
+"Sereikonių k., Baltijos kelio g. 2, 39236": null,
+"Raščių k. 1A, 60298": null,
+"Kaunas, Armoniškių g. 31, 46401": [
+54.8592596,
+23.8371183
+],
+"Lazdijų sen., Janaslavo k. 11, 67170": null,
+"Vilnius, Kirtimų g. 33, 02300": [
+54.6271882,
+25.1488989
+],
+"Kalotės k., Medelyno g. 126, 96332": null,
+"Juodgirio k. 1, 58212": null,
+"Igliaukos k., Prienų g. 7, 69117": [
+54.5578235,
+23.6562921
+],
+"Ariogala, Žemaičių g. 30, 60255": [
+55.2608969,
+23.4889921
+],
+"Tryškiai, Beržų g. 24/Drąsiųjų g. 7, 88155": null,
+"Kalnuotės 1 k. 15130": null,
+"Skabeikių k. 4, 85233": null,
+"Ruoščių k. 1, 57109": null,
+"Alytaus g. 59, Krosnos k., 67443": null,
+"Bačkonių k., Pastrėvio g. 1A, 56240": null,
+"Minijos g. 1, Aleksandravo k., 90390": null,
+"Laivių k., Platelių g. 1a, 97317": null,
+"Rainių k., Telšių g. 2B, 88401": null,
+"Vabalų k., Paršežerio g. 1, 75406": null,
+"Rimšų k., Tauragės g. 29, 74280": null,
+"Plungė, Rietavo g. 109, 90106": [
+55.8956358,
+21.8620648
+],
+"Plungė, Stoties g. 7C, 90115": [
+55.9203765,
+21.8321274
+],
+"Jovaišiškės k., Telšių g. 127, 90107": null,
+"Mozūriškiai, Mozūriškių 10, 71382": null,
+"Seredžius, S. Šimkaus g. 69, 74425": [
+55.0788217,
+23.3966544
+],
+"Klaipėda, Priešpilio g. 5, 91240": [
+55.7041452,
+21.129605
+],
+"Telšiai, Masčio g. 21, 87139": [
+55.9771178,
+22.26512
+],
+"Šilutė, Šiaurės g. 1, 99116": [
+55.3559499,
+21.46861
+],
+"Kaunas, Betygalos g. 8, 47183": [
+54.9045123,
+23.8797231
+],
+"Kuosiškių k. 4, 83169": null,
+"Panevėžys, S. Kerbedžio g. 7F, 35104": [
+55.7431842,
+24.3424992
+],
+"Luokė, Telšių g. 66, 88236": [
+55.9013437,
+22.5062918
+],
+"Gulbiniškių k. 7, 70481": null,
+"Švenčionys, Mokyklos g. 23, 18111": [
+55.1383517,
+26.1566383
+],
+"Mažeikiai, Daukšos g. 29 / Žemaitijos g. 69, 89132": null,
+"Aleksandrijos k., Kikonių g. 10, 40335": [
+55.8245155,
+25.0010783
+],
+"Dvariškių vs. 2, 40402": null,
+"Vabalninkas, S. Nėries g. 35, 41341": [
+55.9749816,
+24.7401279
+],
+"Sausalaukės k. 2, 29345": null,
+"Šilagalio k., Panevėžio aplinkl. 22, 36258": null,
+"Katyčių k., 75493": null,
+"Klaipėda, Smiltelės g. 17, 95188": [
+55.6700767,
+21.1928851
+],
+"Salaperaugio k., Europos g. 1, 69286": null,
+"Utena, Kupiškio g. 12, 28135": [
+55.4815309,
+25.5789004
+],
+"Utena, J. Basanavičiaus g. 129, 28216": [
+55.5051132,
+25.6246367
+],
+"Radviliškis, Versmės g. 2, 82197": [
+55.8154505,
+23.5436826
+],
+"Jakų k., Vilniaus pl. 9, 96322": null,
+"Kaunas, Ateities pl. 50B, 52106": [
+54.9261978,
+24.0603282
+],
+"Kazlavo k. 4, 69285": null,
+"Škilinpamūšio k., Liepų g. 4, 39421": null,
+"Cirkliškio k., Aukštaičių g. 2A, 18122": [
+55.1200151,
+26.131442
+],
+"Kaunas, Garažų g. 20, 50314": [
+54.9236864,
+24.0008317
+],
+"Neveronių k., Martinavos g. 1, 54475": [
+54.9234812,
+24.0721042
+],
+"Marijampolė, Statybininkų g. 8, 68108": [
+54.5778933,
+23.3769145
+],
+"Kreivukės k., 69232": null,
+"Lėkėčių k., Šakių g. 3, 71229": [
+54.9774137,
+23.4836691
+],
+"Čekoniškių k., 14207": null,
+"Pašvenčio k., 74218": null,
+"Panarvės k., 67168": null,
+"Alytus, Pramonės g. 5, 62323": [
+54.4231105,
+24.018735
+],
+"Ignacavos k., Kauno pl. 18, 59149": null,
+"Pašakarnių k. Pašakarnių g. 1, 85271": null,
+"Ukmergė, Kareivinių g. 64, 20184": [
+55.2589928,
+24.7903869
+],
+"Pageležių k, 20278": null,
+"Vilnius, Jankiškių g. 43a, 02300": [
+54.6518904,
+25.1856677
+],
+"Kaniūkų k., 64104": null,
+"Alytaus k., 64464": [
+54.4071385,
+24.1017634
+],
+"Kantališkių k., 69841": null,
+"Gustaičių k., 59296": null,
+"Dumblės k., 17178": null,
+"Tartoko k., 17127": null,
+"Darbėnai, Laisvės g. 15, 97264": [
+56.0248447,
+21.2649886
+],
+"Rietavas, Lėgų k. 1, 90305": null,
+"Žemaitkiemio k., Liepų g. 4, 99317": null,
+"Židikai, Mažeikių g. 10, 89442": [
+56.3176397,
+22.0135973
+],
+"Utena, Pramonės g. 16, 28119": [
+55.4946795,
+25.6458529
+],
+"Kretingsodžio k., 97100": null,
+"Grigaliūnų k. 11, 59281": null,
+"Krekenava, Tilto g. 35, 38305": [
+55.5415229,
+24.1080011
+],
+"Ilgakiemio k., Prienų g. 22,": null,
+"Juodalaukių k. 2, 32104": null,
+"Vilnius, Sodų g. 22, 03211": [
+54.6695608,
+25.2790539
+],
+"Brazdigalos k. 1, 39198": null,
+"Kerelių k. 1A, 40473": null,
+"Kaunas, A. Juozapavičiaus pr. 90, 45267": [
+54.8787413,
+23.9343057
+],
+"Klaipėda, Taikos pr. 70A-1, 93202": [
+55.666436,
+21.172644
+],
+"Molėtai, Vilniaus g. 101, 33112": [
+55.2239273,
+25.4052818
+],
+"Panevėžys, Pušaloto g. 193A, 191A": [
+55.6438442,
+24.3656879
+],
+"Šiauliai, Dubijos g. 1C,": [
+55.9264011,
+23.3076316
+],
+"Utena, Pramonės g. 23, 28124": [
+55.4900614,
+25.6509863
+],
+"Lazdijai, Turistų g. 32, 67102": [
+54.2288661,
+23.5282733
+],
+"Daugų k., Neveiglo g. 25, 64144": [
+54.3668526,
+24.3375602
+],
+"Vilnius, Justiniškių g. 12, 05131": [
+54.7025557,
+25.2190197
+],
+"Kuodaičių k., 75101": null,
+"Ąžuolų Būdos k., 69452": null,
+"Margavos k., 54471": null,
+"Vejukų k. 5, 60345": null,
+"Pasūduonės k., L.Taunio g. 3, 69331": null,
+"Gobergiškės k., Dvaro g. 1, 92498": null,
+"Naujoji Akmenė, V. Kudirkos g. 21A, 85145": [
+56.3184686,
+22.8855297
+],
+"Likiškėliai, Pabalių g. 11, 64381": null,
+"Valantiškio k., 41131": null,
+"Jurbarkas, Muitinės g. 22A, 74111": [
+55.0781356,
+22.7448669
+],
+"Klišių k., Pievų g. 2, 74211": null,
+"Salaperaugio k., Europos g. 13a, 69286": null,
+"Jaučakių k., 54217": null,
+"Gargždai, Dariaus ir Girėno g. 10, 96144": [
+55.7074247,
+21.380302
+],
+"Tirkšliai, Laukų g. 10, 89330": [
+56.2625551,
+22.3104529
+],
+"Palanga, Ganyklų g. 28C, 00126": [
+55.9234396,
+21.0759718
+],
+"Pasvalys, Mūšos g. 18, 39104": [
+56.1604952,
+24.4430632
+],
+"Plungė, Lentpjūvės g. 10A, 90118": [
+55.9214099,
+21.8525815
+],
+"Veiverių k., Kauno g. 85, 59285": [
+54.7609694,
+23.7132251
+],
+"Užuovėjos k., 82215": null,
+"Girkalnio k., Žemaičių g. 39, 60311": [
+55.3183227,
+23.2108121
+],
+"Kalnujų k. 1, 60191": null,
+"Griškabūdis, A. Skelčio g., 71296": [
+54.8504993,
+23.1714484
+],
+"Bučių k., 75381": null,
+"Gineikių k., 75445": null,
+"Taurų k., Tilžės pl. 362, 72142": null,
+"Žygaičių k., Žygaičių g. 2, 73282": [
+55.3040172,
+22.041082
+],
+"Ožtakių k., Dariaus ir Girėno g. 76, 88321": null,
+"Vilnius, Zujūnų g. 2A, 06200": [
+54.7101432,
+25.1620535
+],
+"Užubalių k., Senasis Ukmergės kl. 4, 14013": null,
+"Vilkaraisčio k., 15173": null,
+"Kaišiadorys, Paukštininkų g. 13, 56161": [
+54.8643372,
+24.4365487
+],
+"Joniškis, Turgaus g. 3, 84172": [
+56.22829,
+23.6136707
+],
+"Kaunas, Islandijos pl. 191D, 49170": [
+54.9314194,
+23.9508055
+],
+"Joniškis, Vilniaus g. 72, 84172": [
+56.2212954,
+23.5960422
+],
+"Salaperaugio k., Europos g. 9, 69286": null
+}
