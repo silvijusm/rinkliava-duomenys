@@ -3,8 +3,9 @@ on:
   push:
     branches: [main]
     paths: ["tools/**", ".github/workflows/kainos.yml"]
-  schedule:
-    - cron: "23 7-15 * * 1-5"
+  # LEA 2026-12-28 išjungė viešą Excel nuorodą. Grąžinti, kai bus sutartas duomenų šaltinis:
+  # schedule:
+  #   - cron: "23 7-15 * * 1-5"
   workflow_dispatch:
 permissions:
   contents: write
